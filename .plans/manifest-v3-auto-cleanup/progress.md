@@ -4,6 +4,6 @@
 
 | Goalname | Description | Completion status |
 |---|---|---|
-| 01-core-lifecycle | The service worker detects AI-managed groups, cleans collapsed groups present at browser startup, tr... | 💤 incomplete |
-| 02-protection-and-package | Users can protect a manually created group from the tab context menu, and the unpacked extension has... | 💤 incomplete |
-| 03-browser-validation | Required browser stories pass with evidence for cleanup, protection, and preservation of unrelated g... | 💤 incomplete |
+| 01-core-lifecycle | The service worker detects AI-managed groups using exact documented boundaries, waits for a bounded ... | 💤 incomplete |
+| 02-protection-and-package | Users can protect one specific group using a validated title-plus-tab-URL fingerprint, and the unpac... | 💤 incomplete |
+| 03-browser-validation | Required browser stories pass from isolated, disposable Chrome profiles with exact tab/group fixture... | 💤 incomplete |

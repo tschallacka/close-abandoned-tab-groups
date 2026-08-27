@@ -15,22 +15,22 @@
 ## Objective
 
 § 4.1
-Verify the service-worker source parses as JavaScript.
+Run node --check background.js from repository root and require zero exit status.
 
 ## Instructions
 
 § 5.1
-<direct action on this one target>
+Run node --check background.js from the repository root.
 
 ## Acceptance criteria
 
 § 6.1
-<observable result for this target>
+node --check background.js exits zero.
 
 ## Handoff
 
 § 7.1
-<what the next named work unit can rely on>
+W01-W03 have a syntax-level proof.
 
 ## Atomicity check
 

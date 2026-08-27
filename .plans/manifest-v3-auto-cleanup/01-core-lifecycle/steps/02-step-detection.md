@@ -15,22 +15,22 @@
 ## Objective
 
 § 4.1
-Classify a group as AI-managed from its title or tab URL using the documented conservative detector.
+Classify only whole normalized title tokens claude/chatgpt/openai/gemini/copilot/perplexity/artifacts/anthropic or exact hostnames claude.ai/chatgpt.com/chat.openai.com/gemini.google.com/copilot.microsoft.com/perplexity.ai; reject subdomains and lookalikes.
 
 ## Instructions
 
 § 5.1
-<direct action on this one target>
+In background.js, normalize group titles by trimming, lowercasing, and splitting on non-alphanumeric boundaries. Accept only these whole title tokens: claude, chatgpt, openai, gemini, copilot, perplexity, artifacts, anthropic. Parse tab URLs with URL and accept only hostname equality with claude.ai, chatgpt.com, chat.openai.com, gemini.google.com, copilot.microsoft.com, or perplexity.ai; subdomains are rejected.
 
 ## Acceptance criteria
 
 § 6.1
-<observable result for this target>
+A whole normalized title token or exact allowed hostname returns true; www hosts, subdomains, lookalike domains, arbitrary substrings, malformed URLs, and ordinary non-AI groups return false.
 
 ## Handoff
 
 § 7.1
-<what the next named work unit can rely on>
+W09 and W11 can rely on a conservative, inspectable detector.
 
 ## Atomicity check
 

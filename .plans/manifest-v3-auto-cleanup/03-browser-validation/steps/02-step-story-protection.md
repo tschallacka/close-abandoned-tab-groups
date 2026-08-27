@@ -15,22 +15,22 @@
 ## Objective
 
 § 4.1
-Verify the tab context-menu Protect action prevents cleanup of a protected AI-looking group.
+Run US-02 with two collapsed same-named Claude groups having distinct canonical URL fingerprints; protect one, restart Chrome, and record screenshot/result/recovery evidence.
 
 ## Instructions
 
 § 5.1
-<direct action on this one target>
+Execute US-02 only after verifying and consuming `ui-story-runs/evidence/W08/result.json` and `.png`. From a fresh disposable Chrome profile, create collapsed group A titled Claude with exactly https://claude.ai/ and https://example.com/; create collapsed group B titled Claude with exactly https://claude.ai/ and https://example.org/; protect group A through the tab context menu; close/reopen Chrome through normal UI; record results in ui-story-runs/US-02.md with screenshot evidence.
 
 ## Acceptance criteria
 
 § 6.1
-<observable result for this target>
+Pass only when ui-story-runs/US-02.md references ui-story-runs/evidence/US-02/result.png and records the context-menu click, exact canonical fingerprints, startup/restart timestamps, measured wait, visible result, and any bugs.md recovery row.
 
 ## Handoff
 
 § 7.1
-<what the next named work unit can rely on>
+The protection behavior has direct browser evidence.
 
 ## Atomicity check
 

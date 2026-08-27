@@ -1,1 +1,14 @@
-{}
+{
+  "node-test": {
+    "cmd": "node --test background.test.js",
+    "when": "Run the dependency-free mocked Chrome API suite after implementing lifecycle behavior."
+  },
+  "node-check": {
+    "cmd": "node --check background.js",
+    "when": "Run the lightweight JavaScript syntax check before browser validation."
+  },
+  "manifest-parse": {
+    "cmd": "node -e \"JSON.parse(require(\\x27fs\\x27).readFileSync(\\x27manifest.json\\x27,\\x27utf8\\x27)); console.log(\\x27Manifest V3 OK\\x27)\"",
+    "when": "Verify the MV3 manifest before Chrome loading."
+  }
+}

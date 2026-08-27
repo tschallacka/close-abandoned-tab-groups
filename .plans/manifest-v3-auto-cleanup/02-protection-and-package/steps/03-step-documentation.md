@@ -20,17 +20,17 @@ Document cleanup rules, protection behavior, detector coverage, and unpacked ins
 ## Instructions
 
 § 5.1
-<direct action on this one target>
+Update README.md so cleanup eligibility, exact protection fingerprint, manual AI-looking-group limitation, permissions, and installation behavior match the implementation plan.
 
 ## Acceptance criteria
 
 § 6.1
-<observable result for this target>
+README.md contains no claim that all manually created AI-looking groups are auto-detectable or automatically protected; its permission and setup claims match manifest.json.
 
 ## Handoff
 
 § 7.1
-<what the next named work unit can rely on>
+W08 and W15 can validate the documented package contract.
 
 ## Atomicity check
 

@@ -3,4 +3,4 @@
 ## Automated tests
 
 § 2.1
-Load the extension in chrome://extensions and require no manifest errors.
+Load the unpacked directory from chrome://extensions and record the MV3 manifest version, service worker status, and absence of errors.

@@ -20,17 +20,17 @@ Declare a valid Manifest V3 service worker and the minimum permissions required 
 ## Instructions
 
 § 5.1
-<direct action on this one target>
+In manifest.json, keep manifest_version 3, declare background.js as the module service worker, and retain only required permissions.
 
 ## Acceptance criteria
 
 § 6.1
-<observable result for this target>
+Chrome accepts the manifest as MV3 and the declared APIs are available.
 
 ## Handoff
 
 § 7.1
-<what the next named work unit can rely on>
+W08 can load the unpacked package.
 
 ## Atomicity check
 

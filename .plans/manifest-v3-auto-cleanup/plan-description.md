@@ -28,7 +28,7 @@ manifest.json declares the MV3 service worker and permissions. background.js own
 ## Constraints and decisions
 
 § 7.1
-Manifest V3 compatibility is mandatory. Manual groups are protected conservatively by leaving non-AI-looking groups untouched and providing an explicit Protect action for ambiguous/manual groups. The extension removes tabs in a target group, allowing Chrome to remove the group itself.
+Manifest V3 compatibility is mandatory. The extension protects non-AI manual groups by default. A manually created group that intentionally uses an AI-looking name or AI-site tabs cannot be distinguished from an automated group by Chrome; it must be explicitly protected through the tab context menu before cleanup. Protection uses schema-versioned title and sorted tab-URL fingerprints.
 
 ## Risks and open questions
 
@@ -43,12 +43,12 @@ Verification target: a local Chrome profile with the unpacked extension loaded f
 ## Approach decisions
 
 § 10.1
-A service worker was chosen because MV3 disallows persistent background pages. Tab removal is the cleanup primitive because Chrome's tabGroups API has no direct close-group method. Name and URL heuristics were chosen because the Chrome API does not identify whether a group was manually or programmatically created.
+A service worker was chosen because Manifest V3 disallows persistent background pages. Tab removal is the cleanup primitive because chrome.tabGroups has no direct close-group method. Name and URL heuristics are used because Chrome does not identify whether a group was manually or programmatically created. This keeps the package MV3-compatible while making cleanup observable and reversible through explicit protection.
 
 ## UI classification
 
 - UI affected: yes
-- Rationale: <why>
+- Rationale: This keeps the package MV3-compatible while making cleanup observable and reversible through explicit protection.
 
 ## UI validation
 
@@ -59,4 +59,4 @@ A service worker was chosen because MV3 disallows persistent background pages. T
 ## Adversarial review
 
 - Artifact: `adversarial-review.md`
-- Status: 💤 pending
+- Status: ✅ approved
