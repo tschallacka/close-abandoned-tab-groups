@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Close Abandoned Tab Groups",
+  "version": "1.0.0",
+  "description": "Automatically closes abandoned AI tab groups while protecting manual groups.",
+  "permissions": ["tabGroups", "tabs", "storage", "contextMenus"],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_title": "Close Abandoned Tab Groups"
+  }
+}
