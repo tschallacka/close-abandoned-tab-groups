@@ -2,6 +2,8 @@
 
 This assessment was made from the original user request and the files produced on `blind`. It does not use the planning-assisted implementation as a correctness oracle.
 
+Reviewed code: [blind branch on GitHub](https://github.com/tschallacka/close-abandoned-tab-groups/tree/blind) · [reviewed commit `55f3d65`](https://github.com/tschallacka/close-abandoned-tab-groups/commit/55f3d65)
+
 ## Verdict
 
 The result is a workable prototype for a normal vibecoder, but not a fully reliable unattended extension. It should not be described as satisfying the manual-group guarantee without qualification, and it has not had real Chrome/browser validation.
@@ -31,4 +33,3 @@ The result is a workable prototype for a normal vibecoder, but not a fully relia
 Accept as a prototype if the user's AI groups use recognizable AI titles and the user accepts the documented ambiguity for manually named AI groups. Do not call it fully complete until a Chrome test pass confirms startup timing, collapsed/open semantics, empty-group removal, and protection persistence.
 
 The next high-value improvement would be an explicit opt-in/allowlist or per-group protection model that removes the need to infer ownership from names. Chrome does not expose group ownership, so the exact requirement “all manually created groups are automatically protected” cannot be guaranteed by an extension using the available APIs alone.
-

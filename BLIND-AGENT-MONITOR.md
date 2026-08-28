@@ -2,6 +2,8 @@
 
 This report records the blind implementation run requested after the planning-assisted work. It intentionally excludes chat activity.
 
+Public artifacts: [blind branch](https://github.com/tschallacka/close-abandoned-tab-groups/tree/blind) · [blind implementation commit](https://github.com/tschallacka/close-abandoned-tab-groups/commit/55f3d65)
+
 ## Run identity and isolation
 
 - Agent session/thread ID: `01a0476d-cd0a-7751-9501-f65d45495973`
